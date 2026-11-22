@@ -15,7 +15,7 @@ I am a data scientist driven by the intersection of **technology and results**. 
 ---
 
 ### 🛠️ Recent Projects
-- * NETRAFLOW - Traffic Analysis with Dashboard and SQL AI agent ([Check it Out!](https://netraflow.divyomchaudhary.tech))
+- * NETRAFLOW - Traffic Analysis with Dashboard and SQL AI agent
 <img src="https://divyom-github-assets.s3.ap-south-1.amazonaws.com/animated.gif" width="450" alt="Hi">
 
 - * International student custom analysis: who stays? [International Student analysis repo](https://github.com/DivyomChaudhary/mental_health_analysis_against_social_competence)
