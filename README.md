@@ -36,7 +36,7 @@ I am a data scientist driven by the intersection of **technology and results**. 
 ---
 
 ## 📈 Activity
-<img src="https://gh-activity-graph-ruddy.vercel.app/graph?username=DivyomChaudhary&theme=github-dark" width="100%">
+<!-- <img src="https://gh-activity-graph-ruddy.vercel.app/graph?username=DivyomChaudhary&theme=github-dark" width="100%"> -->
 
 
 ### 🧰 Tech Stack and stuff
@@ -99,7 +99,7 @@ I am a data scientist driven by the intersection of **technology and results**. 
 </table>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=ConfidentialDC&color=blueviolet&style=flat-square&label=2026+PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ConfidentialDC&color=blueviolet&style=flat-square&label=2027+PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 > "Optimizing code to solve real-world problems, one millisecond at a time." 🌬️
