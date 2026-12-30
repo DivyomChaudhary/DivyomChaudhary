@@ -98,4 +98,8 @@ I am a data scientist driven by the intersection of **technology and results**. 
   </tr>
 </table>
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=ConfidentialDC&color=blueviolet&style=flat-square&label=2027+PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
 > "Optimizing code to solve real-world problems, one millisecond at a time." 🌬️
